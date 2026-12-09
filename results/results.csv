@@ -1,0 +1,121 @@
+run,strategy,error_rate_pct,automation_rate_pct,minutes_per_case
+0,Classical RPA,1.5000,40.7500,3.5550
+0,Fully automated IRPA,15.3000,97.0000,0.1800
+0,"HITL, calibrated confidence",1.8500,14.0000,1.5488
+0,"HITL, raw LLM confidence",6.7000,53.7000,0.8295
+1,Classical RPA,1.4500,40.1500,3.5910
+1,Fully automated IRPA,12.8000,97.4000,0.1560
+1,"HITL, calibrated confidence",1.7000,15.8500,1.5097
+1,"HITL, raw LLM confidence",5.4000,54.9000,0.7935
+2,Classical RPA,1.4000,39.8500,3.6090
+2,Fully automated IRPA,14.6500,96.9000,0.1860
+2,"HITL, calibrated confidence",1.7500,14.8500,1.5428
+2,"HITL, raw LLM confidence",7.0500,56.6000,0.7905
+3,Classical RPA,1.8000,40.9500,3.5430
+3,Fully automated IRPA,12.6000,95.9500,0.2430
+3,"HITL, calibrated confidence",1.8500,14.4500,1.6185
+3,"HITL, raw LLM confidence",4.5500,53.6500,0.8775
+4,Classical RPA,1.3000,39.2500,3.6450
+4,Fully automated IRPA,14.0500,96.2000,0.2280
+4,"HITL, calibrated confidence",2.2500,13.8500,1.5510
+4,"HITL, raw LLM confidence",6.2500,54.6500,0.8512
+5,Classical RPA,1.0000,40.3500,3.5790
+5,Fully automated IRPA,13.3000,96.9500,0.1830
+5,"HITL, calibrated confidence",1.8000,15.2500,1.5232
+5,"HITL, raw LLM confidence",5.5000,55.3000,0.8077
+6,Classical RPA,1.6000,39.0000,3.6600
+6,Fully automated IRPA,13.2000,96.7500,0.1950
+6,"HITL, calibrated confidence",1.4500,14.7000,1.5248
+6,"HITL, raw LLM confidence",5.0500,56.7500,0.7950
+7,Classical RPA,1.9000,40.5000,3.5700
+7,Fully automated IRPA,14.3000,96.5500,0.2070
+7,"HITL, calibrated confidence",2.1000,13.8500,1.5555
+7,"HITL, raw LLM confidence",5.7000,55.3000,0.8257
+8,Classical RPA,1.0000,38.7000,3.6780
+8,Fully automated IRPA,14.3500,97.9000,0.1260
+8,"HITL, calibrated confidence",1.4500,13.8500,1.5060
+8,"HITL, raw LLM confidence",6.0000,58.1000,0.7230
+9,Classical RPA,1.2500,39.5000,3.6300
+9,Fully automated IRPA,13.6500,97.3500,0.1590
+9,"HITL, calibrated confidence",1.5500,16.2000,1.4775
+9,"HITL, raw LLM confidence",6.2000,57.7000,0.7538
+10,Classical RPA,1.1500,40.4500,3.5730
+10,Fully automated IRPA,14.3500,97.7000,0.1380
+10,"HITL, calibrated confidence",2.1500,15.1500,1.4708
+10,"HITL, raw LLM confidence",6.6500,56.1500,0.7612
+11,Classical RPA,1.9000,41.4000,3.5160
+11,Fully automated IRPA,13.2000,97.2000,0.1680
+11,"HITL, calibrated confidence",2.0000,14.5000,1.5143
+11,"HITL, raw LLM confidence",5.8500,56.1000,0.7845
+12,Classical RPA,1.8500,39.7500,3.6150
+12,Fully automated IRPA,13.6000,96.8500,0.1890
+12,"HITL, calibrated confidence",2.2000,15.2000,1.5285
+12,"HITL, raw LLM confidence",6.8000,55.8000,0.8047
+13,Classical RPA,1.4000,39.9000,3.6060
+13,Fully automated IRPA,13.6500,97.0500,0.1770
+13,"HITL, calibrated confidence",2.3000,15.9500,1.5105
+13,"HITL, raw LLM confidence",5.8000,57.5500,0.7695
+14,Classical RPA,1.3000,39.8500,3.6090
+14,Fully automated IRPA,13.8000,97.3500,0.1590
+14,"HITL, calibrated confidence",1.5500,14.4500,1.5128
+14,"HITL, raw LLM confidence",5.9000,55.7000,0.7837
+15,Classical RPA,1.3000,38.0500,3.7170
+15,Fully automated IRPA,13.2500,96.7000,0.1980
+15,"HITL, calibrated confidence",1.4500,15.5500,1.5413
+15,"HITL, raw LLM confidence",5.3500,54.6500,0.8287
+16,Classical RPA,1.5500,39.0000,3.6600
+16,Fully automated IRPA,13.5500,97.0500,0.1770
+16,"HITL, calibrated confidence",1.5000,15.5500,1.4985
+16,"HITL, raw LLM confidence",5.1000,55.4500,0.8010
+17,Classical RPA,1.2000,41.4500,3.5130
+17,Fully automated IRPA,12.3500,96.8500,0.1890
+17,"HITL, calibrated confidence",2.0000,15.9000,1.5337
+17,"HITL, raw LLM confidence",5.2500,55.4000,0.8107
+18,Classical RPA,1.8000,39.8500,3.6090
+18,Fully automated IRPA,12.4500,97.3000,0.1620
+18,"HITL, calibrated confidence",1.6000,15.5000,1.5195
+18,"HITL, raw LLM confidence",5.2000,55.2500,0.7927
+19,Classical RPA,1.5000,38.6000,3.6840
+19,Fully automated IRPA,13.8500,96.2000,0.2280
+19,"HITL, calibrated confidence",2.3500,15.1500,1.5540
+19,"HITL, raw LLM confidence",5.3000,54.4000,0.8550
+20,Classical RPA,1.2000,41.5000,3.5100
+20,Fully automated IRPA,13.8000,96.6500,0.2010
+20,"HITL, calibrated confidence",2.2000,14.0000,1.5622
+20,"HITL, raw LLM confidence",5.9500,55.1500,0.8235
+21,Classical RPA,1.0500,39.9500,3.6030
+21,Fully automated IRPA,14.8000,97.1000,0.1740
+21,"HITL, calibrated confidence",1.9500,15.4000,1.5300
+21,"HITL, raw LLM confidence",6.3000,56.9500,0.7762
+22,Classical RPA,1.3500,40.1500,3.5910
+22,Fully automated IRPA,13.4500,96.7500,0.1950
+22,"HITL, calibrated confidence",1.5000,15.2500,1.5322
+22,"HITL, raw LLM confidence",6.1500,55.9500,0.8070
+23,Classical RPA,1.1500,39.0000,3.6600
+23,Fully automated IRPA,12.9500,97.3000,0.1620
+23,"HITL, calibrated confidence",1.6000,15.8500,1.4985
+23,"HITL, raw LLM confidence",5.5000,57.6000,0.7575
+24,Classical RPA,1.7000,40.3000,3.5820
+24,Fully automated IRPA,14.0500,96.5000,0.2100
+24,"HITL, calibrated confidence",2.0000,15.6500,1.5240
+24,"HITL, raw LLM confidence",7.2000,55.4000,0.8265
+25,Classical RPA,1.3000,40.1000,3.5940
+25,Fully automated IRPA,14.2500,96.3500,0.2190
+25,"HITL, calibrated confidence",1.5500,15.5500,1.5413
+25,"HITL, raw LLM confidence",6.1500,57.4000,0.8033
+26,Classical RPA,1.6500,40.3500,3.5790
+26,Fully automated IRPA,14.4500,97.2000,0.1680
+26,"HITL, calibrated confidence",1.9500,15.5500,1.4737
+26,"HITL, raw LLM confidence",6.7500,56.2500,0.7823
+27,Classical RPA,1.5500,38.2000,3.7080
+27,Fully automated IRPA,14.5500,96.6000,0.2040
+27,"HITL, calibrated confidence",2.0000,15.7500,1.5517
+27,"HITL, raw LLM confidence",6.4000,57.8000,0.7860
+28,Classical RPA,1.0500,39.1500,3.6510
+28,Fully automated IRPA,13.7500,97.2500,0.1650
+28,"HITL, calibrated confidence",1.9500,14.3000,1.5308
+28,"HITL, raw LLM confidence",5.8000,54.7500,0.8025
+29,Classical RPA,1.5000,40.5500,3.5670
+29,Fully automated IRPA,13.2500,97.2500,0.1650
+29,"HITL, calibrated confidence",1.6000,15.5000,1.5037
+29,"HITL, raw LLM confidence",5.7000,57.4500,0.7620
